@@ -1,0 +1,12 @@
+{
+  "name": "umrah-travels-uk",
+  "version": "1.0.0",
+  "description": "Premium Luxury Umrah Booking Portal",
+  "main": "script.js",
+  "scripts": {
+    "start": "echo 'System ready'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
